@@ -8,7 +8,7 @@ const controlPanelSlice = createSlice({
     layersHidden: mql.matches,
     detailsHidden: mql.matches,
     collapsed: mql.matches,
-    showAbout: false,
+    showAbout: !localStorage.getItem('aboutSeen'),
   },
   reducers: {
     collapse: (state, action) => {

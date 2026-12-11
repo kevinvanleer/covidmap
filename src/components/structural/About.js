@@ -13,9 +13,18 @@ export const About = ({ onHide }) => (
     maxWidth="80ch"
     margin="1em"
   >
-    <Text fontSize="heading">About this visualization</Text>
+    <Text as="h2" fontSize="heading" margin="0">
+      About this visualization
+    </Text>
     <Spacer height="1.5em" />
     <div style={{ overflow: 'auto' }}>
+      <Text>
+        An interactive historical map of the COVID-19 pandemic. Explore cases
+        and deaths by US county and state from January 2020 through March 2023,
+        when the New York Times ended its data collection, and by country
+        worldwide. Use the timeline to play back how the pandemic spread.
+      </Text>
+      <Spacer height="1em" />
       <Text>
         COVID-19 cases and deaths are displayed as blue and red choropleths as
         reported by the New York Times. Onset, the date of the first case in

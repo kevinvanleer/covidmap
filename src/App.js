@@ -52,6 +52,7 @@ function App() {
 
   const onShowAbout = useCallback(
     (show) => {
+      if (!show) localStorage.setItem('aboutSeen', '1');
       dispatch(setShowAbout(show));
     },
     [dispatch]
