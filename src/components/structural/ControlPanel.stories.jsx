@@ -1,6 +1,6 @@
 import React from 'react';
 import moment from 'moment';
-import { ControlPanel } from './ControlPanel.js';
+import { ControlPanel } from './ControlPanel.jsx';
 import { covidData } from '../../test/caseData.js';
 import { layers } from '../../mapboxConfig.js';
 

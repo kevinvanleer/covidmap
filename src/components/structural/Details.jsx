@@ -13,9 +13,9 @@ import {
   faCompress,
 } from '@fortawesome/free-solid-svg-icons';
 
-import { Stats } from './Stats.js';
-import AreaChart from '../core/d3AreaChart.js';
-import BarChart from '../core/d3BarChart.js';
+import { Stats } from './Stats.jsx';
+import AreaChart from '../core/d3AreaChart.jsx';
+import BarChart from '../core/d3BarChart.jsx';
 
 import { releaseHold, setSelectedFeature } from '../../state/ui/map.js';
 

@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import Map from '../core/Map.js';
+import Map from '../core/Map.jsx';
 
 const FullscreenMap = styled(Map)`
   position: absolute;

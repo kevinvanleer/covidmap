@@ -4,8 +4,8 @@ import { get, inRange } from 'lodash';
 import { useSelector, useDispatch } from 'react-redux';
 import { Flexbox, Spacer } from 'kvl-react-ui';
 
-import { LayerItem } from '../presentation/LayerItem.js';
-import { MultiSelect } from './MultiSelect.js';
+import { LayerItem } from '../presentation/LayerItem.jsx';
+import { MultiSelect } from './MultiSelect.jsx';
 
 import {
   updateActiveLayers,

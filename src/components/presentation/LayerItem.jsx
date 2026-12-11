@@ -2,7 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Flexbox, Spacer, Text, SquareButton } from 'kvl-react-ui';
-import { CompactLegend as Legend } from '../structural/CompactLegend.js';
+import { CompactLegend as Legend } from '../structural/CompactLegend.jsx';
 
 export const LayerItem = styled(
   ({ className, onClick, config, active, collapsed }) => (

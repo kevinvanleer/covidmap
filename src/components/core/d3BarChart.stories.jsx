@@ -1,5 +1,5 @@
 import React from 'react';
-import BarChart from './d3BarChart.js';
+import BarChart from './d3BarChart.jsx';
 
 const data = [
   { date: '2010', value: 72 },

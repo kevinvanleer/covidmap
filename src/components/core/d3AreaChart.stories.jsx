@@ -1,6 +1,6 @@
 import React from 'react';
 import moment from 'moment';
-import AreaChart from './d3AreaChart.js';
+import AreaChart from './d3AreaChart.jsx';
 import { covidData } from '../../test/caseData.js';
 
 const current = covidData.find((r) => r.date === '2020-05-01');

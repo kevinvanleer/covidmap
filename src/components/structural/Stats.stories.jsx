@@ -1,5 +1,5 @@
 import React from 'react';
-import { Stats } from './Stats.js';
+import { Stats } from './Stats.jsx';
 
 export default {
   component: Stats,
