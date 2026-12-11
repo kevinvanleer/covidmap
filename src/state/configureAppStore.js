@@ -93,8 +93,7 @@ export default function configureAppStore(preloadedState) {
     },
   };
 
-  if (process.env.NODE_ENV !== 'production' && module.hot) {
-    module.hot.accept('./core', () => store.replaceReducer(rootReducer));
+  if (import.meta.env.DEV) {
     storeConfig.middleware.push(loggerMiddleware);
     storeConfig.enhancers.push(monitorReducersEnhancer);
   }

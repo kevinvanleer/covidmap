@@ -34,7 +34,7 @@ function App() {
   const activeLayers = useSelector((state) => state.ui.map.activeLayers);
 
   useEffect(() => {
-    if (process.env.NODE_ENV === 'production') {
+    if (import.meta.env.PROD) {
       ReactGA.pageview(window.location.pathname + window.location.search);
     }
   }, []);

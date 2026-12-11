@@ -1,5 +1,5 @@
 import React from 'react';
-import { About } from './About.js';
+import { About } from './About.jsx';
 
 export default {
   component: About,

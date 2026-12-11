@@ -1,5 +1,5 @@
 import React from 'react';
-import { MultiSelect } from './MultiSelect.js';
+import { MultiSelect } from './MultiSelect.jsx';
 
 export default {
   component: MultiSelect,
