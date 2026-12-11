@@ -22,7 +22,6 @@ test('nCi', () => {
   expect(nCi(3, 3)).toBe(1);
 });
 
-//t,i,pi
 test('bezierTerm', () => {
   expect(bezierTerm(0, 0, 0)).toBe(0);
   expect(bezierTerm(0, 0, 1)).toBe(1);

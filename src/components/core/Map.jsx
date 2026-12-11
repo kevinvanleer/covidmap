@@ -218,9 +218,6 @@ const MapboxMap = ({ sources, activeLayers, layers, date, ...props }) => {
 
   useEffect(() => {
     if (initialized && worldData) {
-      /*const twoWeeksAgo = moment(date)
-        .subtract(2, 'weeks')
-        .format('YYYY-MM-DD');*/
       for (const [key, value] of Object.entries(worldData)) {
         setFeatureState(
           map,
@@ -232,18 +229,6 @@ const MapboxMap = ({ sources, activeLayers, layers, date, ...props }) => {
             parseInt(get(population, [key, 'POPESTIMATE2019'], 0))
           )
         );
-        /*setFeatureState(
-          map,
-          key,
-          'us-county-centroids',
-          undefined,
-          value,
-          date,
-          centroidState(
-            twoWeeksAgo,
-            parseInt(get(population, [key, 'POPESTIMATE2019'], 0))
-          )
-        );*/
       }
     }
   }, [initialized, date, worldData, map, population]);

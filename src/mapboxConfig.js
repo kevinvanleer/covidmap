@@ -7,13 +7,6 @@ import {
   faUsers,
 } from '@fortawesome/free-solid-svg-icons';
 
-/*
-const fluCasesEst2019 = 35.5e6;
-const fluDeathsEst2019 = 34200;
-const fluCasesPerCapita = 35.5 / 328.2;
-const fluDeathsPerCapita = 34200 / 328.2e6;
-*/
-
 import { cubicBezierFindY } from './util/bezier.js';
 
 const casesColor = '#00f';
@@ -319,7 +312,6 @@ const usLegendConfig = {
   cases: {
     fillColor: casesColor,
     gradient: generateLegendGradient(
-      //1e6,
       usCountyTotalCasesUpperBound,
       legendLabelMagnitude,
       [1e-3, 1e-2, 1e-1, 1],
@@ -785,71 +777,6 @@ const usLayersState = [
     },
   },
   ...generateBaseLayers(sourceUsStates, 'us-states'),
-  /*{
-    legend: {
-      label: 'Hotspots',
-      icon: faViruses,
-    },
-    id: 'us-hotspots',
-    type: 'symbol',
-    source: 'us-state-centroids',
-    layout: {
-      'icon-image': 'corona-red',
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.1, 20, 1],
-      'icon-ignore-placement': true,
-    },
-    paint: {
-      'icon-opacity': ['to-number', ['feature-state', 'hotspot']],
-      'icon-color': 'red',
-    },
-  },
-  {
-    legend: {
-      label: 'Hotspots',
-      icon: faViruses,
-    },
-    id: 'us-per-capita-hotspots',
-    type: 'symbol',
-    source: 'us-state-centroids',
-    layout: {
-      'icon-image': 'corona-red',
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.1, 20, 1],
-      'icon-ignore-placement': true,
-    },
-    paint: {
-      'icon-opacity': ['to-number', ['feature-state', 'perCapitaHotspot']],
-      'icon-color': 'red',
-    },
-  },
-  {
-    legend: {
-      label: 'Onset',
-      icon: faVirus,
-    },
-    id: 'us-first-case',
-    type: 'symbol',
-    source: 'us-state-centroids',
-    layout: {
-      'icon-image': 'corona-green',
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.2, 20, 1],
-      'icon-ignore-placement': true,
-    },
-    paint: {
-      'icon-opacity': ['to-number', ['feature-state', 'firstCase']],
-      'icon-color': 'red',
-    },
-  },
-  {
-    id: 'us-state-names',
-    type: 'symbol',
-    source: 'us-state-centroids',
-    minzoom: 7,
-    layout: { 'text-field': ['get', 'NAME'], 'text-ignore-placement': true },
-    paint: {
-      'text-halo-color': '#fff',
-      'text-halo-width': 1,
-    },
-  },*/
 ];
 const usLayersCounty = [
   {
@@ -1260,17 +1187,9 @@ export const layerGroups = {
       name: 'Misc',
       layers: [
         'us-county-infection-rate',
-        //'us-county-cases-vs-flu',
-        //'us-county-cases-vs-avg',
-        //'us-county-deaths-vs-flu',
-        //'us-county-deaths-vs-avg',
         'us-per-capita-hotspots',
         'us-county-population',
         'us-state-infection-rate',
-        //'us-state-cases-vs-flu',
-        //'us-state-cases-vs-avg',
-        //'us-state-deaths-vs-flu',
-        //'us-state-deaths-vs-avg',
         'us-per-capita-hotspots',
         'us-state-population',
         ...getUsCommonLayers(),
