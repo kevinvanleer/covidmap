@@ -78,8 +78,8 @@ export const ControlPanel = ({ layers, activeLayers, onShowAbout, date }) => {
       zIndex={100}
     >
       <Flexbox alignItems="center">
-        <Text nowrap fontSize="heading">
-          COVID-19
+        <Text as="h1" nowrap fontSize="heading" margin="0">
+          COVID-19 Map
         </Text>
         <Spacer width="1em" flexGrow={1} />
         <Flexbox marginBetween="0.2em" alignItems="center">
@@ -118,6 +118,9 @@ export const ControlPanel = ({ layers, activeLayers, onShowAbout, date }) => {
           />
         </Flexbox>
       </Flexbox>
+      <Text as="p" fontSize="detail" margin="0.25em 0 0">
+        Historical data, January 2020 to March 2023
+      </Text>
       <Divider horizontal margin="0.5em 0" />
       <Flexbox
         flexDirection="column"
