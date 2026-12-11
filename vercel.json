@@ -1,12 +1,19 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/resources/:resource*",
-      "destination": "https://geo-covid19-api.herokuapp.com/resources/:resource*"
+      "src": "/static/(.*)",
+      "headers": { "Cache-Control": "public, max-age=31536000, immutable" },
+      "continue": true
     },
     {
-      "source": "/api/:resource*",
-      "destination": "https://geo-covid19-api.herokuapp.com/api/:resource*"
-    }
+      "src": "/resources/(.*)",
+      "dest": "https://geo-covid19-api.herokuapp.com/resources/$1"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "https://geo-covid19-api.herokuapp.com/api/$1"
+    },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "status": 404, "dest": "/404.html" }
   ]
 }

@@ -11,36 +11,48 @@
   <meta name="msapplication-TileColor" content="#da532c">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
-  <meta name="title" content="COVID-19 Map" />
-  <meta name="site_name" content="COVID-19 Map" />
-  <meta name="description" content="COVID-19 pandemic daily analysis" />
-  <meta name="image" content="https://www.kevinvanleer.com/img/covid19-screenshot.jpg" />
-  <meta name="url" content="http://covid19.kevinvanleer.com" />
-  <meta property="og:title" content="COVID-19 Map" />
-  <meta property="og:site_property" content="COVID-19 Map" />
-  <meta property="og:description" content="COVID-19 pandemic daily analysis" />
+  <title>Historical COVID-19 Map: US County, State and Global Cases and Deaths, 2020–2023</title>
+  <meta name="description" content="Interactive historical map of COVID-19 cases and deaths by US county and state (New York Times data, January 2020 to March 2023) and by country, with per-capita rates, hotspots and day-by-day playback." />
+  <link rel="canonical" href="https://covid19.kevinvanleer.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Historical COVID-19 Map" />
+  <meta property="og:title" content="Historical COVID-19 Map: US County, State and Global Data, 2020–2023" />
+  <meta property="og:description" content="Interactive historical map of COVID-19 cases and deaths by US county, state and country, January 2020 to March 2023." />
+  <meta property="og:url" content="https://covid19.kevinvanleer.com/" />
   <meta property="og:image" content="https://www.kevinvanleer.com/img/covid19-screenshot.jpg" />
-  <meta property="og:image-alt" content="COVID-19 app screenshot showing choropleth visualization" />
-  <meta property="og:url" content="http://covid19.kevinvanleer.com" />
+  <meta property="og:image:alt" content="Choropleth map of US COVID-19 cases by county" />
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image:alt" content="App screenshot">
+  <meta name="twitter:image:alt" content="Choropleth map of US COVID-19 cases by county">
   <link href="https://api.mapbox.com/mapbox-gl-js/v1.11.1/mapbox-gl.css" rel="stylesheet" />
-  <title>COVID-19 Map</title>
 </head>
 
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
-  <div id="root"></div>
-  <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+  <div id="root">
+    <main style="max-width: 80ch; margin: 2em auto; padding: 0 1em; font-family: sans-serif; color: #eee; background: #282c34;">
+      <h1>Historical COVID-19 Map</h1>
+      <p>
+        An interactive archive of the COVID-19 pandemic in the United States and around the world.
+        Explore cumulative and new cases and deaths by US county and state from January 2020 through
+        March 2023, when the New York Times ended its data collection, along with country-level data worldwide.
+      </p>
+      <h2>What the map shows</h2>
+      <ul>
+        <li>Cases and deaths by US county, US state and country, as totals and per capita</li>
+        <li>Day-by-day playback of how the pandemic spread</li>
+        <li>Onset: the date of the first reported case in each county</li>
+        <li>Hotspots: counties where cases grew at least 20% in two weeks, or where at least 1% of residents were infected in two weeks</li>
+        <li>Death rate, comparing deaths to cases reported two weeks earlier</li>
+      </ul>
+      <h2>Data sources</h2>
+      <ul>
+        <li><a href="https://github.com/nytimes/covid-19-data">The New York Times</a>: US cases and deaths, from state and local health agencies</li>
+        <li><a href="https://covid19.who.int/">World Health Organization</a>: global cases and deaths</li>
+        <li><a href="https://www2.census.gov/programs-surveys/popest/datasets/2010-2019/counties/totals/">US Census Bureau</a>: 2019 county population estimates</li>
+        <li><a href="https://data.worldbank.org/indicator/SP.POP.TOTL">World Bank</a>: country population estimates</li>
+      </ul>
+      <noscript><p>The interactive map requires JavaScript.</p></noscript>
+    </main>
+  </div>
 </body>
 
 </html>
