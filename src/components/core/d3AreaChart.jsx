@@ -32,7 +32,6 @@ const AreaChart = ({
       svg.selectAll('*').remove();
       let x = d3
         .scaleTime()
-        //.domain(d3.extent(casesData, (d) => d.date))
         .domain([
           moment('2020-01-01', 'YYYY-MM-DD'),
           moment().subtract(1, 'days'),
@@ -44,14 +43,6 @@ const AreaChart = ({
         .domain([0, Math.max(get(last(casesData), 'cases', 0), 10)])
         .nice()
         .range([height - margin.bottom, margin.top]);
-
-      /*
-      let ym = d3
-        .scaleLinear()
-        .domain([0, last(mortalityData).value])
-        .nice()
-        .range([height - margin.bottom, margin.top]);
-        */
 
       let xAxis = (g) =>
         g
@@ -78,22 +69,6 @@ const AreaChart = ({
               .attr('font-weight', 'bold')
               .text(casesData.y)
           );
-      /*
-      let ymAxis = (g) =>
-        g
-          .attr('transform', `translate(${width - margin.right},0)`)
-          .call(d3.axisRight(ym))
-          .call((g) => g.select('.domain').remove())
-          .call((g) =>
-            g
-              .select('.tick:last-of-type text')
-              .clone()
-              .attr('x', 3)
-              .attr('text-anchor', 'start')
-              .attr('font-weight', 'bold')
-              .text(mortalityData.y)
-          );
-          */
 
       let curve = d3.curveStep;
       let areaC = d3
@@ -117,7 +92,6 @@ const AreaChart = ({
       svg.append('path').datum(casesData).attr('fill', 'red').attr('d', areaM);
       svg.append('g').call(xAxis);
       svg.append('g').call(ycAxis);
-      //svg.append('g').call(ymAxis);
 
       const markerColor = '#ccc';
       if (currentDate && !isEmpty(data)) {
